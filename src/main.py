@@ -170,7 +170,7 @@ def main():
 
     # 8) PDF render
     week_tag = now.strftime("%Y-%m-%d")
-    out_pdf = f"weekly_auto_brief_{week_tag}.pdf"
+    out_pdf = f"weekly_automotive_brief_{week_tag}.pdf"
     render_pdf(
         report_text,
         out_pdf,

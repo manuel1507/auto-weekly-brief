@@ -1,7 +1,10 @@
 {
   "ExpandedNodes": [
     "",
-    "\\src"
+    "\\src",
+    "\\src\\enrich",
+    "\\src\\ingest",
+    "\\src\\report"
   ],
   "SelectedNode": "\\src\\main.py",
   "PreviewInSolutionExplorer": false
